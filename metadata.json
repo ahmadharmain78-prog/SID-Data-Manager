@@ -1,0 +1,5 @@
+{
+  "name": " SID Data Manager",
+  "description": "A web application to manage village information data (SID), featuring dynamic forms, data sheets, and exports to Excel and Word.",
+  "requestFramePermissions": []
+}
